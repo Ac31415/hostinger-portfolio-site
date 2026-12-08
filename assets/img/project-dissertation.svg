@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <!-- Twilight Backdrop & Glows -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121622" />
+      <stop offset="55%" stop-color="#181E2E" />
+      <stop offset="100%" stop-color="#1E1B26" />
+    </linearGradient>
+    <radialGradient id="glowCoral" cx="84%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#f4623a" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f4623a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="76%" r="46%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="62%" cy="62%" r="40%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="coverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2234" />
+      <stop offset="100%" stop-color="#131826" />
+    </linearGradient>
+    <linearGradient id="bottomScrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1018" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0D1018" stop-opacity="0.72" />
+    </linearGradient>
+
+    <!-- Arrow Gradients (userSpaceOnUse so zero-height horizontal lines render properly) -->
+    <linearGradient id="arrow12" gradientUnits="userSpaceOnUse" x1="1064" y1="255" x2="1096" y2="255">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="arrow23" gradientUnits="userSpaceOnUse" x1="1306" y1="386" x2="858" y2="414">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <linearGradient id="arrow34" gradientUnits="userSpaceOnUse" x1="1064" y1="549" x2="1096" y2="549">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#f4623a" />
+    </linearGradient>
+
+    <!-- Subtle Coordinate Grid Pattern -->
+    <pattern id="gridPattern" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.24" />
+    </pattern>
+
+    <!-- Drop Shadows -->
+    <filter id="coverShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#070A12" flood-opacity="0.72" />
+    </filter>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#070A12" flood-opacity="0.52" />
+    </filter>
+
+    <!-- Clip Paths -->
+    <clipPath id="coverClip">
+      <rect x="88" y="76" width="514" height="604" rx="14" />
+    </clipPath>
+    <clipPath id="card1Clip">
+      <rect x="652" y="124" width="412" height="262" rx="14" />
+    </clipPath>
+    <clipPath id="card2Clip">
+      <rect x="1100" y="124" width="412" height="262" rx="14" />
+    </clipPath>
+    <clipPath id="card3Clip">
+      <rect x="652" y="418" width="412" height="262" rx="14" />
+    </clipPath>
+    <clipPath id="card4Clip">
+      <rect x="1100" y="418" width="412" height="262" rx="14" />
+    </clipPath>
+
+    <!-- Arrowhead Markers -->
+    <marker id="headAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#fbbf24" />
+    </marker>
+    <marker id="headViolet" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#a78bfa" />
+    </marker>
+    <marker id="headCoral" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#f4623a" />
+    </marker>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1600" height="900" fill="url(#bgGrad)" />
+  <rect width="1600" height="900" fill="url(#gridPattern)" />
+  <rect width="1600" height="900" fill="url(#glowCoral)" />
+  <rect width="1600" height="900" fill="url(#glowCyan)" />
+  <rect width="1600" height="900" fill="url(#glowViolet)" />
+
+  <!-- Subtle Background LiDAR / Contraction Rings -->
+  <g fill="none" stroke="#67e8f9" stroke-opacity="0.07" stroke-dasharray="6 10">
+    <circle cx="1082" cy="402" r="190" stroke-width="1.2" />
+    <circle cx="1082" cy="402" r="320" stroke-width="1.2" />
+    <circle cx="1082" cy="402" r="460" stroke-width="1.2" />
+    <circle cx="1082" cy="402" r="610" stroke-width="1" />
+  </g>
+
+  <!-- Bottom Scrim Keeping .project-resting Zone Uncluttered and Legible -->
+  <rect x="0" y="690" width="1600" height="210" fill="url(#bottomScrim)" />
+
+  <!-- ===================================================================== -->
+  <!-- LEFT PANEL: BOUND PH.D. DISSERTATION MONOGRAPH (x=88..618, y=76..686) -->
+  <!-- ===================================================================== -->
+
+  <!-- Layered Page Edges -->
+  <rect x="104" y="88" width="514" height="592" rx="14" fill="#1E2538" stroke="#334155" stroke-width="1" />
+  <rect x="96" y="82" width="514" height="598" rx="14" fill="#252E44" stroke="#475569" stroke-width="1" />
+
+  <!-- Front Cover Shell -->
+  <g filter="url(#coverShadow)">
+    <rect x="88" y="76" width="514" height="604" rx="14" fill="url(#coverGrad)" stroke="#3E4C66" stroke-width="1.5" />
+  </g>
+
+  <g clip-path="url(#coverClip)">
+    <!-- Book Spine & Coral Binding Stripe -->
+    <rect x="88" y="76" width="28" height="604" fill="#101420" />
+    <rect x="116" y="76" width="4" height="604" fill="#f4623a" />
+    <line x1="121" y1="76" x2="121" y2="680" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+
+    <!-- Institution Kicker -->
+    <text x="148" y="120" fill="#ffb8a2"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12.5" font-weight="700" letter-spacing="1.4">FLORIDA ATLANTIC UNIVERSITY · EECS</text>
+
+    <!-- Degree Pill Badge -->
+    <rect x="148" y="140" width="248" height="28" rx="14" fill="#f4623a" fill-opacity="0.16" stroke="#f4623a" stroke-width="1.2" />
+    <text x="272" y="159" text-anchor="middle" fill="#ffb8a2"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12" font-weight="700" letter-spacing="0.9">PH.D. DISSERTATION · DEC 2026</text>
+
+    <!-- Official Dissertation Title -->
+    <g fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700">
+      <text x="148" y="212">Robust, Scalable, and Multimodal</text>
+      <text x="148" y="246">Learning Frameworks for</text>
+      <text x="148" y="280">Autonomous Robot Navigation</text>
+      <text x="148" y="314">and Interaction</text>
+    </g>
+
+    <!-- Short Brand Divider -->
+    <rect x="148" y="336" width="56" height="4" rx="2" fill="#f4623a" />
+
+    <!-- Center Vector Emblem: Concentric LiDAR / Contraction Rings & Converging Trajectory -->
+    <g transform="translate(360, 428)">
+      <circle cx="0" cy="0" r="68" fill="#111624" stroke="#67e8f9" stroke-opacity="0.22" stroke-width="1.2" />
+      <path d="M 0 0 L 58 -24 A 62 62 0 0 1 58 24 Z" fill="#67e8f9" fill-opacity="0.12" />
+      <circle cx="0" cy="0" r="52" fill="none" stroke="#67e8f9" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="4 4" />
+      <circle cx="0" cy="0" r="34" fill="none" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1.4" />
+      <circle cx="0" cy="0" r="16" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.4" />
+      <!-- Trajectory Path Crossing Four Phase Nodes -->
+      <path d="M -50 28 Q -22 -18, 0 -4 T 48 -24" fill="none" stroke="#f4623a" stroke-width="2.6" stroke-linecap="round" />
+      <circle cx="-50" cy="28" r="4.5" fill="#67e8f9" />
+      <circle cx="-18" cy="-4" r="4.5" fill="#fbbf24" />
+      <circle cx="16" cy="-12" r="4.5" fill="#a78bfa" />
+      <circle cx="48" cy="-24" r="5" fill="#f4623a" />
+      <circle cx="0" cy="0" r="3" fill="#F8FAFC" />
+    </g>
+
+    <!-- Divider Above Author Block -->
+    <line x1="148" y1="522" x2="572" y2="522" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1" />
+
+    <!-- Author & Advisors -->
+    <text x="148" y="554" fill="#FFFFFF"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="20" font-weight="700">Wen-Chung Cheng</text>
+    <text x="148" y="582" fill="#CBD5E1"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="13.5">Advisors: Dr. Xiangnan Zhong · Dr. Zhen Ni</text>
+
+    <!-- Bottom Metadata Strip -->
+    <rect x="148" y="610" width="424" height="38" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1" />
+    <text x="360" y="634" text-anchor="middle" fill="#94A3B8"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12.5" font-weight="600">8 Chapters  ·  152 Pages  ·  4 Research Phases</text>
+  </g>
+
+  <!-- ======================================================================== -->
+  <!-- RIGHT PANEL: 4-PHASE RESEARCH FRAMEWORK (x=652..1512, y=76..686)         -->
+  <!-- ======================================================================== -->
+
+  <text x="652" y="98" fill="#94A3B8"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="12.5" font-weight="700" letter-spacing="1.6">UNIFIED FOUR-PHASE DOCTORAL RESEARCH ARCHITECTURE</text>
+  <line x1="1126" y1="94" x2="1512" y2="94" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1" />
+  <circle cx="1512" cy="94" r="3" fill="#f4623a" />
+
+  <!-- Progression Connectors -->
+  <!-- 01 -> 02 -->
+  <line x1="1064" y1="255" x2="1093" y2="255" stroke="url(#arrow12)" stroke-width="2.2" marker-end="url(#headAmber)" />
+  <!-- 02 -> 03 (clean rounded bus path across row gutter) -->
+  <path d="M 1306 386 L 1306 396 Q 1306 402, 1300 402 L 864 402 Q 858 402, 858 408 L 858 411"
+    fill="none" stroke="url(#arrow23)" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#headViolet)" />
+  <!-- 03 -> 04 -->
+  <line x1="1064" y1="549" x2="1093" y2="549" stroke="url(#arrow34)" stroke-width="2.2" marker-end="url(#headCoral)" />
+
+  <!-- PHASE 01 CARD (x=652, y=124, w=412, h=262) -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="124" width="412" height="262" rx="14" fill="#1A2133" fill-opacity="0.94" stroke="#67e8f9" stroke-opacity="0.28" stroke-width="1.2" />
+  </g>
+  <g clip-path="url(#card1Clip)">
+    <rect x="652" y="124" width="412" height="5" fill="#67e8f9" />
+    <!-- Phase Header Pill -->
+    <rect x="676" y="148" width="84" height="24" rx="6" fill="#67e8f9" fill-opacity="0.16" stroke="#67e8f9" stroke-opacity="0.45" stroke-width="1" />
+    <text x="718" y="164" text-anchor="middle" fill="#67e8f9"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="700" letter-spacing="0.8">PHASE 01</text>
+    <text x="772" y="164" fill="#64748B"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="600">CH. 3–4</text>
+
+    <!-- Mini Schematic 01: RRT Branching Tree + DWA Arcs -->
+    <g transform="translate(952, 146)">
+      <rect x="0" y="0" width="88" height="62" rx="8" fill="#101522" stroke="#67e8f9" stroke-opacity="0.28" stroke-width="1" />
+      <g stroke="#67e8f9" stroke-width="1.3" fill="none" stroke-linecap="round">
+        <path d="M 14 48 L 32 36 L 44 20 L 66 14" />
+        <path d="M 32 36 L 48 44 L 72 48" stroke-opacity="0.7" />
+        <path d="M 44 20 L 34 10" stroke-opacity="0.7" />
+        <path d="M 48 44 L 62 32" stroke="#f4623a" stroke-width="1.5" />
+      </g>
+      <circle cx="14" cy="48" r="2.5" fill="#fbbf24" />
+      <circle cx="66" cy="14" r="2.5" fill="#67e8f9" />
+      <circle cx="72" cy="48" r="2.2" fill="#67e8f9" />
+      <circle cx="62" cy="32" r="2.5" fill="#f4623a" />
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="676" y="232" fill="#F8FAFC"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="20.5" font-weight="700">Algorithmic Efficiency &amp; Eval</text>
+    <text x="676" y="264" fill="#CBD5E1"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="13.5">PPO/A2C · Dynamic ε-DQN + DWA · RRT Stats</text>
+    <text x="676" y="286" fill="#94A3B8"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="12.5">Automated statistical benchmarking on ROS</text>
+
+    <!-- Result Pill Badge -->
+    <rect x="676" y="328" width="268" height="32" rx="16" fill="#67e8f9" fill-opacity="0.14" stroke="#67e8f9" stroke-opacity="0.45" stroke-width="1" />
+    <text x="810" y="349" text-anchor="middle" fill="#67e8f9"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12.5" font-weight="700">14× Nav Gain · SPIE / IEEE ICCR</text>
+  </g>
+
+  <!-- PHASE 02 CARD (x=1100, y=124, w=412, h=262) -->
+  <g filter="url(#cardShadow)">
+    <rect x="1100" y="124" width="412" height="262" rx="14" fill="#1A2133" fill-opacity="0.94" stroke="#fbbf24" stroke-opacity="0.28" stroke-width="1.2" />
+  </g>
+  <g clip-path="url(#card2Clip)">
+    <rect x="1100" y="124" width="412" height="5" fill="#fbbf24" />
+    <rect x="1124" y="148" width="84" height="24" rx="6" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1" />
+    <text x="1166" y="164" text-anchor="middle" fill="#fbbf24"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="700" letter-spacing="0.8">PHASE 02</text>
+    <text x="1220" y="164" fill="#64748B"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="600">CH. 5</text>
+
+    <!-- Mini Schematic 02: Maze + LiDAR Scan Fan -->
+    <g transform="translate(1400, 146)">
+      <rect x="0" y="0" width="88" height="62" rx="8" fill="#101522" stroke="#fbbf24" stroke-opacity="0.28" stroke-width="1" />
+      <path d="M 10 10 L 78 10 L 78 52 L 10 52 Z M 30 10 L 30 36 M 56 52 L 56 26" fill="none" stroke="#64748B" stroke-width="2" />
+      <path d="M 18 44 Q 20 18, 44 22 T 70 18" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M 44 22 L 64 12 L 72 28 Z" fill="#fbbf24" fill-opacity="0.18" />
+      <circle cx="44" cy="22" r="3" fill="#fbbf24" />
+      <circle cx="70" cy="18" r="2.5" fill="#f4623a" />
+    </g>
+
+    <text x="1124" y="232" fill="#F8FAFC"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="20.5" font-weight="700">Sim-to-Real Policy Transfer</text>
+    <text x="1124" y="264" fill="#CBD5E1"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="13.5">Automated Gazebo → Physical TurtleBot PPO</text>
+    <text x="1124" y="286" fill="#94A3B8"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="12.5">Continuous zero-shot LiDAR maze navigation</text>
+
+    <rect x="1124" y="328" width="236" height="32" rx="16" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1" />
+    <text x="1242" y="349" text-anchor="middle" fill="#fbbf24"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12.5" font-weight="700">88.1% Unseen Maze · MDPI</text>
+  </g>
+
+  <!-- PHASE 03 CARD (x=652, y=418, w=412, h=262) -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="418" width="412" height="262" rx="14" fill="#1A2133" fill-opacity="0.94" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1.2" />
+  </g>
+  <g clip-path="url(#card3Clip)">
+    <rect x="652" y="418" width="412" height="5" fill="#a78bfa" />
+    <rect x="676" y="442" width="84" height="24" rx="6" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" />
+    <text x="718" y="458" text-anchor="middle" fill="#a78bfa"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="700" letter-spacing="0.8">PHASE 03</text>
+    <text x="772" y="458" fill="#64748B"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="600">CH. 6</text>
+
+    <!-- Mini Schematic 03: Contracting Leader-Follower Trajectories -->
+    <g transform="translate(952, 440)">
+      <rect x="0" y="0" width="88" height="62" rx="8" fill="#101522" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1" />
+      <path d="M 12 16 Q 36 16, 50 28 T 76 31" fill="none" stroke="#67e8f9" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M 12 46 Q 36 46, 50 33 T 76 31" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" />
+      <ellipse cx="64" cy="31" rx="14" ry="8" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-dasharray="2 2" />
+      <circle cx="12" cy="16" r="2.5" fill="#67e8f9" />
+      <circle cx="12" cy="46" r="2.5" fill="#a78bfa" />
+      <circle cx="76" cy="31" r="2.8" fill="#F8FAFC" />
+    </g>
+
+    <text x="676" y="526" fill="#F8FAFC"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="20.5" font-weight="700">Certified Multi-Robot Control</text>
+    <text x="676" y="558" fill="#CBD5E1"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="13.5">Contraction Metric Learning · Weight Transfer</text>
+    <text x="676" y="580" fill="#94A3B8"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="12.5">Synchronized leader-follower trajectory tracking</text>
+
+    <rect x="676" y="622" width="256" height="32" rx="16" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" />
+    <text x="804" y="643" text-anchor="middle" fill="#a78bfa"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12.5" font-weight="700">Certified Stability · SPIE 2025</text>
+  </g>
+
+  <!-- PHASE 04 CARD (x=1100, y=418, w=412, h=262) -->
+  <g filter="url(#cardShadow)">
+    <rect x="1100" y="418" width="412" height="262" rx="14" fill="#1A2133" fill-opacity="0.94" stroke="#f4623a" stroke-opacity="0.32" stroke-width="1.2" />
+  </g>
+  <g clip-path="url(#card4Clip)">
+    <rect x="1100" y="418" width="412" height="5" fill="#f4623a" />
+    <rect x="1124" y="442" width="84" height="24" rx="6" fill="#f4623a" fill-opacity="0.16" stroke="#f4623a" stroke-opacity="0.5" stroke-width="1" />
+    <text x="1166" y="458" text-anchor="middle" fill="#ffb8a2"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="700" letter-spacing="0.8">PHASE 04</text>
+    <text x="1220" y="458" fill="#64748B"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="11.5" font-weight="600">CH. 7–8</text>
+
+    <!-- Mini Schematic 04: Acoustic Rings + Ground-Aerial Link -->
+    <g transform="translate(1400, 440)">
+      <rect x="0" y="0" width="88" height="62" rx="8" fill="#101522" stroke="#f4623a" stroke-opacity="0.32" stroke-width="1" />
+      <circle cx="24" cy="44" r="10" fill="none" stroke="#f4623a" stroke-opacity="0.65" stroke-width="1.2" />
+      <circle cx="24" cy="44" r="18" fill="none" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1.1" />
+      <circle cx="24" cy="44" r="3" fill="#f4623a" />
+      <!-- Quadcopter node top-right & wireless link -->
+      <line x1="26" y1="42" x2="64" y2="18" stroke="#67e8f9" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="3 3" />
+      <line x1="56" y1="18" x2="72" y2="18" stroke="#67e8f9" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="56" cy="18" r="2.2" fill="#67e8f9" />
+      <circle cx="72" cy="18" r="2.2" fill="#67e8f9" />
+      <circle cx="64" cy="18" r="3" fill="#F8FAFC" />
+    </g>
+
+    <text x="1124" y="526" fill="#F8FAFC"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="20.5" font-weight="700">Multimodal Edge Memory &amp; RAG</text>
+    <text x="1124" y="558" fill="#CBD5E1"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="13.5">EchoNav VLM/ALM + Chroma DB · Aerial-Ground</text>
+    <text x="1124" y="580" fill="#94A3B8"
+      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="12.5">Local quantized reasoning in Webots emergency scenes</text>
+
+    <rect x="1124" y="622" width="292" height="32" rx="16" fill="#f4623a" fill-opacity="0.16" stroke="#f4623a" stroke-opacity="0.5" stroke-width="1" />
+    <text x="1270" y="643" text-anchor="middle" fill="#ffb8a2"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="12" font-weight="700">&gt;60% Acoustic Nav · IEEE ICTAI 2026</text>
+  </g>
+</svg>
